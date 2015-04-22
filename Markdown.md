@@ -42,3 +42,15 @@ As Kanye West said:
 
 > We're living the future so
 > the present is our past.
+
+
+##インラインコード
+I think you should use an
+`<addr>` element here instead.
+
+##シンタックスハイライト
+```C#
+Public void Main(){
+    Console.WriteLine("Hello world!");
+}
+```
