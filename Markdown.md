@@ -50,13 +50,13 @@ I think you should use an
 
 ##シンタックスハイライト
 ```C#
-Public void Main(){
+Public static void Main(String[] args){
     Console.WriteLine("Hello world!");
 }
 ```
 <pre>
 ```C#
-Public void Main(){
+Public static void Main(String[] args){
     Console.WriteLine("Hello world!");
 }
 ```
