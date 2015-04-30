@@ -64,7 +64,7 @@ Public void Main(){
 ``` ruby
 puts "Hello world!"
 ```
-<pr>
+<pre>
 ``` ruby
 puts "Hello world!"
 ```
