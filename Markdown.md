@@ -61,6 +61,14 @@ Public void Main(){
 }
 ```
 </pre>
+``` ruby
+puts "Hello world!"
+```
+<pr>
+``` ruby
+puts "Hello world!"
+```
+</pre>
 ##コードブロック
 ```
 コードブロック
