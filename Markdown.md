@@ -54,7 +54,13 @@ Public void Main(){
     Console.WriteLine("Hello world!");
 }
 ```
+##コードブロック
+```
+コードブロック
+```
+<pre>
 
 ```
-ボーダー付き引用段落
+コードブロック
 ```
+</pre>
