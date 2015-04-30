@@ -54,12 +54,18 @@ Public void Main(){
     Console.WriteLine("Hello world!");
 }
 ```
+<pre>
+```C#
+Public void Main(){
+    Console.WriteLine("Hello world!");
+}
+```
+</pre>
 ##コードブロック
 ```
 コードブロック
 ```
 <pre>
-
 ```
 コードブロック
 ```
